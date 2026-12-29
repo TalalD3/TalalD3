@@ -32,7 +32,39 @@ I have a Master's in Data Engineering and Web Technologies. **I'm available for 
 <a href="https://talald3-dini.hf.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-try-dini-dark.svg"><img src="assets/button-try-dini-light.svg" height="36" alt="Try Dini"></picture></a>
 <a href="https://github.com/TalalD3/Dini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-dini-code-dark.svg"><img src="assets/button-dini-code-light.svg" height="36" alt="Read the code of Dini"></picture></a>
 
-## Built for businesses
+## The official site of a printing brand
+
+<a href="https://royalink-dz.com">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/royalink-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/royalink-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/royalink-dark.svg">
+  <img src="assets/royalink-light.svg" width="100%" alt="ROYALiNK, روايال إنك. Find what fits your printer. Next to it, the home page of ROYALiNK.">
+</picture>
+</a>
+
+**ROYALiNK** is an Algerian brand of printing supplies: toner, ink, drums and spare parts. I built its official site alone, from the design to the admin dashboard, with Next.js, TypeScript and MongoDB.
+
+- **Find the right product.** Choose a printer, and the compatibility guide shows the supplies that fit it.
+- **Find a seller.** An interactive map of Algeria shows the points of sale in each province.
+- **Managed from a dashboard.** The brand's team updates products, points of sale and pages itself, with Excel import and export. The site is in Arabic, French and English.
+
+<a href="https://royalink-dz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-royalink-dark.svg"><img src="assets/button-royalink-light.svg" height="36" alt="Visit ROYALiNK"></picture></a>
+
+## I'm the founder of ZERONE
+
+<a href="https://zer0ne.netlify.app/ar">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zerone-dark.svg">
+  <img src="assets/zerone-light.svg" width="100%" alt="ZERONE. Websites, online stores, software and AI. ZERO and ONE share the letter O.">
+</picture>
+</a>
+
+**ZERONE** builds websites, online stores, management software and AI assistants in Algeria, with hand-written code that belongs to the client. On its site, in Arabic and [English](https://zer0ne.netlify.app/en), you can work out the price of a project yourself.
+
+<a href="https://zer0ne.netlify.app/ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-zerone-dark.svg"><img src="assets/button-zerone-light.svg" height="36" alt="Visit ZERONE"></picture></a>
+
+## More for businesses
 
 <table>
   <tr>
@@ -51,7 +83,7 @@ I have a Master's in Data Engineering and Web Technologies. **I'm available for 
   </tr>
 </table>
 
-I also made [ROYALiNK](https://royalink-dz.com), the site of a printing-supplies brand, YAMAMA, shop and workshop software for a mattress maker, and, with a teammate, the furniture store [Rhino Creative](https://rhino-crtv.com). The code of these projects is private.
+I also made YAMAMA, shop and workshop software for a mattress maker, and, with a teammate, the furniture store [Rhino Creative](https://rhino-crtv.com). The code of the business projects is private.
 
 ## Tools
 
