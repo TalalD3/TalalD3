@@ -88,3 +88,5 @@ I also made YAMAMA, shop and workshop software for a mattress maker, and, with a
 ## Tools
 
 TypeScript, JavaScript, Python, React, Next.js, Node.js, Electron, MongoDB, PostgreSQL, SQLite
+
+<sub>© 2026 Talal Douibi</sub>
